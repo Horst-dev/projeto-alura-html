@@ -1,0 +1,133 @@
+@import url("https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat&display=swap");
+
+:root {
+  --cor-principal: #13123f;
+  --cor-secundaria: #a1c2bd;
+  --cor-terciaria: #8eeed4;
+  --cor-hover: #2f7a97;
+
+  --fonte-principal: var(--fonte-principal);
+  --fonte-secundaria: var(--fonte-secundaria);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  /* height: 100vh; */
+  box-sizing: border-box;
+  background-color: var(--cor-principal);
+  color: var(--cor-secundaria);
+}
+.Titulo-destaque {
+  color: var(--cor-terciaria);
+}
+
+.cabecalho {
+  padding: 2% 0% 0% 15%;
+}
+
+.cabecalho_menu {
+  display: flex;
+  gap: 80px;
+}
+
+.cabecalho_menu_link {
+  font-family: var(--fonte-secundaria);
+  font-size: 1.5rem;
+  color: var(--cor-terciaria);
+  text-decoration: none;
+}
+
+.apresentacao {
+  padding: 5% 15%;
+  display: flex;
+  gap: 82px;
+  align-items: center;
+  justify-content: space-between;
+}
+.apresentacao_conteudo {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.apresentacao_conteudo_titulo {
+  font-size: 2.25rem;
+  font-family: var(--fonte-principal);
+}
+
+.apresentacao_conteudo_texto {
+  font-size: 1.5rem;
+  font-family: var(--fonte-secundaria);
+}
+
+.apresentacao_subtitulo {
+  font-family: var(--fonte-principal);
+  font-weight: 400;
+  font-size: 1.5rem;
+}
+
+.apresentacao__links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.apresentacao__links__navegacao {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  width: 50%;
+  background-color: var(--cor-principal);
+  color: var(--cor-secundaria);
+  text-align: center;
+  align-items: center;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.5rem;
+  padding: 21.5px 0;
+  text-decoration: none;
+  border-color: var(--cor-terciaria);
+  border-style: ridge;
+  border-width: 2px;
+  font-family: var(--fonte-secundaria);
+}
+.apresentacao__links__link:hover {
+  background-color: var(--cor-hover);
+}
+
+.apresentacao_imagem {
+  width: 50%;
+}
+
+.rodape {
+  font-family: var(--fonte-secundaria);
+  font-size: 1.5rem;
+  font-weight: 400;
+  background-color: var(--cor-terciaria);
+  color: var(--cor-principal);
+  text-align: center;
+  padding: 2%;
+}
+
+@media (max-width: 1200px) {
+  .apresentacao {
+    flex-direction: column-reverse;
+  }
+  .cabecalho {
+    padding: 6% 15% 0% 15%;
+  }
+  .cabecalho_menu {
+    display: flex;
+    justify-content: center;
+  }
+  .apresentacao_conteudo {
+    width: auto;
+  }
+}
